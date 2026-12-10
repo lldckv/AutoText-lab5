@@ -1,0 +1,6 @@
+rank-bm25
+razdel
+pydantic>=2
+pandas
+numpy
+pytest

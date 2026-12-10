@@ -1,0 +1,30 @@
+метрика,rag,full
+n_questions,20,20
+n_with_gold,0,0
+valid_json_rate,1.0,1.0
+retry_rate,0.0,0.0
+invalid_evidence_id_rate,0.0,0.0
+"EM (answerable, отказ=0)",,
+"F1 (answerable, отказ=0)",,
+answer_accuracy (answerable),,
+F1 (когда модель ответила),,
+evidence_precision,,
+evidence_recall,,
+evidence_f1,,
+evidence_hit,,
+evidence_hit_text (с учётом дубликатов),,
+gold_in_context_rate,,
+gold_in_context_text_rate,,
+answerable_accuracy,,
+refusal_rate,0.5,0.5
+false_refusal_rate (среди answerable),,
+false_answer_rate (среди unanswerable),,
+refusal_precision,,
+refusal_recall,,
+latency_mean_s,3.9461150000000003,6.00011
+latency_median_s,4.0299,3.24945
+latency_p95_s,5.60567,11.62361
+prompt_tokens_mean,625.75,1371.65
+completion_tokens_mean,27.0,29.8
+total_tokens_sum,13055,28029
+tokens_estimated,False,False

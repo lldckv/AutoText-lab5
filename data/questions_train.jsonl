@@ -1,0 +1,80 @@
+{"question_id": "Q049", "question": "Для документа D25: в каком году объект введён в эксплуатацию?", "answer": "2021 год", "evidence_ids": ["D25_P01"], "answerable": true}
+{"question_id": "Q043", "question": "Для документа D22: в каком году объект введён в эксплуатацию?", "answer": "2021 год", "evidence_ids": ["D22_P01"], "answerable": true}
+{"question_id": "Q011", "question": "Для документа D06: в каком году объект введён в эксплуатацию?", "answer": "2018 год", "evidence_ids": ["D06_P01"], "answerable": true}
+{"question_id": "Q012", "question": "Для документа D06: какой регистрационный код указан в утверждённом паспорте?", "answer": "R-06-78", "evidence_ids": ["D06_P04"], "answerable": true}
+{"question_id": "Q033", "question": "Для документа D17: в каком году объект введён в эксплуатацию?", "answer": "2024 год", "evidence_ids": ["D17_P01"], "answerable": true}
+{"question_id": "Q048", "question": "Для документа D24: какой регистрационный код указан в утверждённом паспорте?", "answer": "R-24-21", "evidence_ids": ["D24_P04"], "answerable": true}
+{"question_id": "Q045", "question": "Для документа D23: в каком году объект введён в эксплуатацию?", "answer": "2024 год", "evidence_ids": ["D23_P01"], "answerable": true}
+{"question_id": "Q034", "question": "Для документа D17: какой регистрационный код указан в утверждённом паспорте?", "answer": "R-17-27", "evidence_ids": ["D17_P04"], "answerable": true}
+{"question_id": "Q002", "question": "Для документа D01: какой регистрационный код указан в утверждённом паспорте?", "answer": "R-01-13", "evidence_ids": ["D01_P04"], "answerable": true}
+{"question_id": "Q075", "question": "Для документа D09: В каком часу ежедневно закрывается объект для посетителей?", "answer": null, "evidence_ids": [], "answerable": false}
+{"question_id": "Q046", "question": "Для документа D23: какой регистрационный код указан в утверждённом паспорте?", "answer": "R-23-08", "evidence_ids": ["D23_P04"], "answerable": true}
+{"question_id": "Q042", "question": "Для документа D21: какой регистрационный код указан в утверждённом паспорте?", "answer": "R-21-79", "evidence_ids": ["D21_P04"], "answerable": true}
+{"question_id": "Q036", "question": "Для документа D18: какой регистрационный код указан в утверждённом паспорте?", "answer": "R-18-40", "evidence_ids": ["D18_P04"], "answerable": true}
+{"question_id": "Q024", "question": "Для документа D12: какой регистрационный код указан в утверждённом паспорте?", "answer": "R-12-59", "evidence_ids": ["D12_P04"], "answerable": true}
+{"question_id": "Q077", "question": "Для документа D23: Какой адрес электронной почты руководителя приведён в документе?", "answer": null, "evidence_ids": [], "answerable": false}
+{"question_id": "Q070", "question": "Для документа D04: В каком часу ежедневно закрывается объект для посетителей?", "answer": null, "evidence_ids": [], "answerable": false}
+{"question_id": "Q020", "question": "Для документа D10: какой регистрационный код указан в утверждённом паспорте?", "answer": "R-10-33", "evidence_ids": ["D10_P04"], "answerable": true}
+{"question_id": "Q004", "question": "Для документа D02: какой регистрационный код указан в утверждённом паспорте?", "answer": "R-02-26", "evidence_ids": ["D02_P04"], "answerable": true}
+{"question_id": "Q064", "question": "Для документа D22: Какой бюджет на следующий календарный год утверждён для объекта?", "answer": null, "evidence_ids": [], "answerable": false}
+{"question_id": "Q076", "question": "Для документа D16: Какой номер телефона дежурного сотрудника указан в документе?", "answer": null, "evidence_ids": [], "answerable": false}
+{"question_id": "Q059", "question": "Для документа D30: в каком году объект введён в эксплуатацию?", "answer": "2018 год", "evidence_ids": ["D30_P01"], "answerable": true}
+{"question_id": "Q005", "question": "Для документа D03: в каком году объект введён в эксплуатацию?", "answer": "2018 год", "evidence_ids": ["D03_P01"], "answerable": true}
+{"question_id": "Q038", "question": "Для документа D19: какой регистрационный код указан в утверждённом паспорте?", "answer": "R-19-53", "evidence_ids": ["D19_P04"], "answerable": true}
+{"question_id": "Q006", "question": "Для документа D03: какой регистрационный код указан в утверждённом паспорте?", "answer": "R-03-39", "evidence_ids": ["D03_P04"], "answerable": true}
+{"question_id": "Q035", "question": "Для документа D18: в каком году объект введён в эксплуатацию?", "answer": "2018 год", "evidence_ids": ["D18_P01"], "answerable": true}
+{"question_id": "Q041", "question": "Для документа D21: в каком году объект введён в эксплуатацию?", "answer": "2018 год", "evidence_ids": ["D21_P01"], "answerable": true}
+{"question_id": "Q051", "question": "Для документа D26: в каком году объект введён в эксплуатацию?", "answer": "2024 год", "evidence_ids": ["D26_P01"], "answerable": true}
+{"question_id": "Q080", "question": "Для документа D14: В каком часу ежедневно закрывается объект для посетителей?", "answer": null, "evidence_ids": [], "answerable": false}
+{"question_id": "Q063", "question": "Для документа D15: Какова фамилия автора последней редакции документа?", "answer": null, "evidence_ids": [], "answerable": false}
+{"question_id": "Q073", "question": "Для документа D25: Какова фамилия автора последней редакции документа?", "answer": null, "evidence_ids": [], "answerable": false}
+{"question_id": "Q056", "question": "Для документа D28: какой регистрационный код указан в утверждённом паспорте?", "answer": "R-28-73", "evidence_ids": ["D28_P04"], "answerable": true}
+{"question_id": "Q029", "question": "Для документа D15: в каком году объект введён в эксплуатацию?", "answer": "2018 год", "evidence_ids": ["D15_P01"], "answerable": true}
+{"question_id": "Q010", "question": "Для документа D05: какой регистрационный код указан в утверждённом паспорте?", "answer": "R-05-65", "evidence_ids": ["D05_P04"], "answerable": true}
+{"question_id": "Q069", "question": "Для документа D27: Какой бюджет на следующий календарный год утверждён для объекта?", "answer": null, "evidence_ids": [], "answerable": false}
+{"question_id": "Q060", "question": "Для документа D30: какой регистрационный код указан в утверждённом паспорте?", "answer": "R-30-02", "evidence_ids": ["D30_P04"], "answerable": true}
+{"question_id": "Q044", "question": "Для документа D22: какой регистрационный код указан в утверждённом паспорте?", "answer": "R-22-92", "evidence_ids": ["D22_P04"], "answerable": true}
+{"question_id": "Q050", "question": "Для документа D25: какой регистрационный код указан в утверждённом паспорте?", "answer": "R-25-34", "evidence_ids": ["D25_P04"], "answerable": true}
+{"question_id": "Q057", "question": "Для документа D29: в каком году объект введён в эксплуатацию?", "answer": "2024 год", "evidence_ids": ["D29_P01"], "answerable": true}
+{"question_id": "Q066", "question": "Для документа D06: Какой номер телефона дежурного сотрудника указан в документе?", "answer": null, "evidence_ids": [], "answerable": false}
+{"question_id": "Q013", "question": "Для документа D07: в каком году объект введён в эксплуатацию?", "answer": "2021 год", "evidence_ids": ["D07_P01"], "answerable": true}
+{"question_id": "Q015", "question": "Для документа D08: в каком году объект введён в эксплуатацию?", "answer": "2024 год", "evidence_ids": ["D08_P01"], "answerable": true}
+{"question_id": "Q079", "question": "Для документа D07: Какой бюджет на следующий календарный год утверждён для объекта?", "answer": null, "evidence_ids": [], "answerable": false}
+{"question_id": "Q053", "question": "Для документа D27: в каком году объект введён в эксплуатацию?", "answer": "2018 год", "evidence_ids": ["D27_P01"], "answerable": true}
+{"question_id": "Q023", "question": "Для документа D12: в каком году объект введён в эксплуатацию?", "answer": "2018 год", "evidence_ids": ["D12_P01"], "answerable": true}
+{"question_id": "Q003", "question": "Для документа D02: в каком году объект введён в эксплуатацию?", "answer": "2024 год", "evidence_ids": ["D02_P01"], "answerable": true}
+{"question_id": "Q026", "question": "Для документа D13: какой регистрационный код указан в утверждённом паспорте?", "answer": "R-13-72", "evidence_ids": ["D13_P04"], "answerable": true}
+{"question_id": "Q074", "question": "Для документа D02: Какой бюджет на следующий календарный год утверждён для объекта?", "answer": null, "evidence_ids": [], "answerable": false}
+{"question_id": "Q052", "question": "Для документа D26: какой регистрационный код указан в утверждённом паспорте?", "answer": "R-26-47", "evidence_ids": ["D26_P04"], "answerable": true}
+{"question_id": "Q027", "question": "Для документа D14: в каком году объект введён в эксплуатацию?", "answer": "2024 год", "evidence_ids": ["D14_P01"], "answerable": true}
+{"question_id": "Q018", "question": "Для документа D09: какой регистрационный код указан в утверждённом паспорте?", "answer": "R-09-20", "evidence_ids": ["D09_P04"], "answerable": true}
+{"question_id": "Q028", "question": "Для документа D14: какой регистрационный код указан в утверждённом паспорте?", "answer": "R-14-85", "evidence_ids": ["D14_P04"], "answerable": true}
+{"question_id": "Q021", "question": "Для документа D11: в каком году объект введён в эксплуатацию?", "answer": "2024 год", "evidence_ids": ["D11_P01"], "answerable": true}
+{"question_id": "Q055", "question": "Для документа D28: в каком году объект введён в эксплуатацию?", "answer": "2021 год", "evidence_ids": ["D28_P01"], "answerable": true}
+{"question_id": "Q072", "question": "Для документа D18: Какой адрес электронной почты руководителя приведён в документе?", "answer": null, "evidence_ids": [], "answerable": false}
+{"question_id": "Q067", "question": "Для документа D13: Какой адрес электронной почты руководителя приведён в документе?", "answer": null, "evidence_ids": [], "answerable": false}
+{"question_id": "Q001", "question": "Для документа D01: в каком году объект введён в эксплуатацию?", "answer": "2021 год", "evidence_ids": ["D01_P01"], "answerable": true}
+{"question_id": "Q031", "question": "Для документа D16: в каком году объект введён в эксплуатацию?", "answer": "2021 год", "evidence_ids": ["D16_P01"], "answerable": true}
+{"question_id": "Q025", "question": "Для документа D13: в каком году объект введён в эксплуатацию?", "answer": "2021 год", "evidence_ids": ["D13_P01"], "answerable": true}
+{"question_id": "Q068", "question": "Для документа D20: Какова фамилия автора последней редакции документа?", "answer": null, "evidence_ids": [], "answerable": false}
+{"question_id": "Q007", "question": "Для документа D04: в каком году объект введён в эксплуатацию?", "answer": "2021 год", "evidence_ids": ["D04_P01"], "answerable": true}
+{"question_id": "Q030", "question": "Для документа D15: какой регистрационный код указан в утверждённом паспорте?", "answer": "R-15-01", "evidence_ids": ["D15_P04"], "answerable": true}
+{"question_id": "Q078", "question": "Для документа D30: Какова фамилия автора последней редакции документа?", "answer": null, "evidence_ids": [], "answerable": false}
+{"question_id": "Q016", "question": "Для документа D08: какой регистрационный код указан в утверждённом паспорте?", "answer": "R-08-07", "evidence_ids": ["D08_P04"], "answerable": true}
+{"question_id": "Q009", "question": "Для документа D05: в каком году объект введён в эксплуатацию?", "answer": "2024 год", "evidence_ids": ["D05_P01"], "answerable": true}
+{"question_id": "Q065", "question": "Для документа D29: В каком часу ежедневно закрывается объект для посетителей?", "answer": null, "evidence_ids": [], "answerable": false}
+{"question_id": "Q008", "question": "Для документа D04: какой регистрационный код указан в утверждённом паспорте?", "answer": "R-04-52", "evidence_ids": ["D04_P04"], "answerable": true}
+{"question_id": "Q058", "question": "Для документа D29: какой регистрационный код указан в утверждённом паспорте?", "answer": "R-29-86", "evidence_ids": ["D29_P04"], "answerable": true}
+{"question_id": "Q022", "question": "Для документа D11: какой регистрационный код указан в утверждённом паспорте?", "answer": "R-11-46", "evidence_ids": ["D11_P04"], "answerable": true}
+{"question_id": "Q017", "question": "Для документа D09: в каком году объект введён в эксплуатацию?", "answer": "2018 год", "evidence_ids": ["D09_P01"], "answerable": true}
+{"question_id": "Q047", "question": "Для документа D24: в каком году объект введён в эксплуатацию?", "answer": "2018 год", "evidence_ids": ["D24_P01"], "answerable": true}
+{"question_id": "Q014", "question": "Для документа D07: какой регистрационный код указан в утверждённом паспорте?", "answer": "R-07-91", "evidence_ids": ["D07_P04"], "answerable": true}
+{"question_id": "Q037", "question": "Для документа D19: в каком году объект введён в эксплуатацию?", "answer": "2021 год", "evidence_ids": ["D19_P01"], "answerable": true}
+{"question_id": "Q040", "question": "Для документа D20: какой регистрационный код указан в утверждённом паспорте?", "answer": "R-20-66", "evidence_ids": ["D20_P04"], "answerable": true}
+{"question_id": "Q054", "question": "Для документа D27: какой регистрационный код указан в утверждённом паспорте?", "answer": "R-27-60", "evidence_ids": ["D27_P04"], "answerable": true}
+{"question_id": "Q019", "question": "Для документа D10: в каком году объект введён в эксплуатацию?", "answer": "2021 год", "evidence_ids": ["D10_P01"], "answerable": true}
+{"question_id": "Q032", "question": "Для документа D16: какой регистрационный код указан в утверждённом паспорте?", "answer": "R-16-14", "evidence_ids": ["D16_P04"], "answerable": true}
+{"question_id": "Q061", "question": "Для документа D01: Какой номер телефона дежурного сотрудника указан в документе?", "answer": null, "evidence_ids": [], "answerable": false}
+{"question_id": "Q062", "question": "Для документа D08: Какой адрес электронной почты руководителя приведён в документе?", "answer": null, "evidence_ids": [], "answerable": false}
+{"question_id": "Q039", "question": "Для документа D20: в каком году объект введён в эксплуатацию?", "answer": "2024 год", "evidence_ids": ["D20_P01"], "answerable": true}
+{"question_id": "Q071", "question": "Для документа D11: Какой номер телефона дежурного сотрудника указан в документе?", "answer": null, "evidence_ids": [], "answerable": false}
